@@ -169,4 +169,4 @@ if __name__ == '__main__':
             print("Usuario 'maria' inyectado en la bbdd por defecto")
     
     #Arrancamos el servidor en modo desarrollo
-    app.run(host="0.0.0.0")
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
