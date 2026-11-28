@@ -2,7 +2,7 @@ import axios from 'axios';
 
 //Instancia apuntando al servidor FLASK
 const api = axios.create({
-  baseURL: `http://${window.location.hostname}:5000`,
+  baseURL: `https://backend-production-455fc14c.up.railway.app`,
 });
 
 //Configuramos el que intercepta el Token de acceso
