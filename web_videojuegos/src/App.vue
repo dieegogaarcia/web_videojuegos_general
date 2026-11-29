@@ -360,6 +360,13 @@ const juegosFiltrados = computed(() => {
   .footer p {
     margin: 5px 0;
   }
+
+  @media (max-width: 768px) {
+    .catalogo {
+      grid-template-columns: 1fr;
+    }
+  }
+  
 </style>
 
 <style>
